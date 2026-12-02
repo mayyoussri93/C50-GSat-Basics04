@@ -5,9 +5,14 @@ namespace Basics_Session04
     internal class Program
     {
 
-        static void PrintWelcomeMessage()
+        //static void PrintWelcomeMessage()
+        //{
+        //    Console.WriteLine("Welcome to the Library!");
+        //}
+
+        static void PrintBookTitle(string title)
         {
-            Console.WriteLine("Welcome to the Library!");
+            Console.WriteLine("Book title: " + title);
         }
         static void Main(string[] args)
         {
@@ -26,14 +31,12 @@ namespace Basics_Session04
 
             //Q3.Write a method called PrintWelcomeMessage that takes no parameters and prints
             //"Welcome to the Library!".Call it from Main.
+            //PrintWelcomeMessage();
+            //Console.ReadLine();
 
-            PrintWelcomeMessage();
+            //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code"
+            PrintBookTitle("Clean Code");
             Console.ReadLine();
-
-
-
-
-
 
 
         }
