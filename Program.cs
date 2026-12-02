@@ -51,10 +51,19 @@ namespace Basics_Session04
         //    }
         //}
 
-        static void PrintBookInfo(string title, int pages = 300)
+        //static void PrintBookInfo(string title, int pages = 300)
+        //{
+        //    Console.WriteLine($"Book title: {title}, Pages: {pages}");
+        //}
+
+        static void PrintAllTitles(params string[] titles)
         {
-            Console.WriteLine($"Book title: {title}, Pages: {pages}");
+            foreach (string title in titles)
+            {
+                Console.WriteLine(title);
+            }
         }
+
         static void Main(string[] args)
         {
             #region
@@ -141,10 +150,16 @@ namespace Basics_Session04
 
             #region
             //Q11.Using the PrintBookInfo method from the question above, call it by naming the parameters, passing pages before title.
-            PrintBookInfo(pages: 400, title: "The Programmer is good");
-            Console.ReadLine();
+            //PrintBookInfo(pages: 400, title: "The Programmer is good");
+            //Console.ReadLine();
             #endregion
 
+            #region
+            //Q12.Write a method PrintAllTitles(params string[] titles) that prints each title on its own line.
+            //Call it with three book titles.
+            PrintAllTitles("Program 1", "Program 2", "Program 3");
+            Console.ReadLine();
+            #endregion
 
 
         }
