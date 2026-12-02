@@ -134,8 +134,14 @@ namespace Basics_Session04
             #region
             //Q10.Write a method PrintBookInfo(string title, int pages = 300) where pages is optional. Call
             //it once with only a title, and once passing both a title and pages.
-            PrintBookInfo("Clean Code");
-            PrintBookInfo("The Programmer is good", 400);
+            //PrintBookInfo("Clean Code");
+            //PrintBookInfo("The Programmer is good", 400);
+            //Console.ReadLine();
+            #endregion
+
+            #region
+            //Q11.Using the PrintBookInfo method from the question above, call it by naming the parameters, passing pages before title.
+            PrintBookInfo(pages: 400, title: "The Programmer is good");
             Console.ReadLine();
             #endregion
 
