@@ -10,9 +10,13 @@ namespace Basics_Session04
         //    Console.WriteLine("Welcome to the Library!");
         //}
 
-        static void PrintBookTitle(string title)
+        //static void PrintBookTitle(string title)
+        //{
+        //    Console.WriteLine("Book title: " + title);
+        //}
+        static void AddBonusPages(int pages)
         {
-            Console.WriteLine("Book title: " + title);
+            pages += 50;
         }
         static void Main(string[] args)
         {
@@ -34,9 +38,21 @@ namespace Basics_Session04
             //PrintWelcomeMessage();
             //Console.ReadLine();
 
-            //Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code"
-            PrintBookTitle("Clean Code");
+            //Q4.Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code"
+            //PrintBookTitle("Clean Code");
+            //Console.ReadLine();
+
+            //Q5.Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
+            //int pages = 400; and print pages afterward. What do you expect to see, and why?
+            int pages = 400;
+            AddBonusPages(pages);
+            Console.WriteLine(pages);
             Console.ReadLine();
+            // Output: 400
+            // Because 'int' is a value type and is passed by value. 
+            // The method modifies only a copy of the variable, leaving the original 'pages' variable unchanged.
+
+
 
 
         }
